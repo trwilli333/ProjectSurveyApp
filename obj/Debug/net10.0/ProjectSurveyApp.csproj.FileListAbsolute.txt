@@ -1,0 +1,14 @@
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\bin\Debug\net10.0\ProjectSurveyApp.exe
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\bin\Debug\net10.0\ProjectSurveyApp.deps.json
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\bin\Debug\net10.0\ProjectSurveyApp.runtimeconfig.json
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\bin\Debug\net10.0\ProjectSurveyApp.dll
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\bin\Debug\net10.0\ProjectSurveyApp.pdb
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.AssemblyInfoInputs.cache
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.AssemblyInfo.cs
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.csproj.CoreCompileInputs.cache
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.dll
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\refint\ProjectSurveyApp.dll
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.pdb
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ProjectSurveyApp.genruntimeconfig.cache
+C:\Users\Tim Williams\CSharp Learning\GitHubRepos\ProjectSurveyApp\obj\Debug\net10.0\ref\ProjectSurveyApp.dll
